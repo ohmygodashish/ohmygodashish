@@ -8,5 +8,3 @@
 
 - Fun fact **I also like to make music and click photos**
 
-### Visitor Count
-![Visitor Count](https://count.getloli.com/get/@ohmygodashish?theme=rule34)
