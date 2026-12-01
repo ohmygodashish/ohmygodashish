@@ -4,7 +4,6 @@
 
 - All of my projects are available [here](https://github.com/ohmygodashish?tab=repositories)
 
-- Ask me about **Python, Rust, Web3, Deep Learning, .NET**
+- Ask me about **Python, Rust, Web3, Deep Learning**
 
 - Fun fact **I also like to make music and click photos**
-
